@@ -1,11 +1,44 @@
-## [Unreleased]
+# Changelog
 
-- Upgrade Grabbit -> Grabbit 2.
-- Update obsolete package import API call.
+All notable changes to this project will be documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ---
 
-## [1.3.2] - 2027-07-31
+## [Unreleased]
+
+...
+
+---
+
+## [2.0.0] - 2026-12-10
+
+### Added
+- Added separate import menu item for bulk importing v-assets; removed these assets from Essential Assets.
+- Added separate Specific Assets menu item for Advanced FPS Counter; removed from Essential Assets. 
+
+### Changed
+- Updated minimum Unity version to 6.7.
+- Updated `vTabs 2` to new version (seperate package for some reason).
+- Update `Grabbit` to `Grabbit 2` (separate packages).
+- Sorted menu items explicitly.
+- Improve documentation formatting.
+
+### Fixed
+- Update obsolete pacakge import API call.
+
+### Removed
+- Removed `Logwin` from Essential Assets due to bugs and lack of maintenance.
+- Removed `Final IK` Specific Assets menu item.
+- Removed `UMotion Pro` Specific Assets menu item.
+- Removed `Beautify` Specific Assets menu item.
+- Removed `Animancer Pro` Specific Assets menu item.
+
+---
+
+## [1.3.2] - 2026-07-31
 ### Adds essential asset imports
 - Re-adds `vRuler` to essential asset imports (updated to comply with EntityId API).
 - Adds `Ultimate Preview 2 - Pro Edition` to essential asset imports.

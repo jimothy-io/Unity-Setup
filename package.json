@@ -2,8 +2,8 @@
   "name": "io.jimothy.junitysetup",
   "displayName": "jUnitySetup",
   "description": "Automates Unity project setup and configuration.",
-  "unity": "6000.3",
-  "version": "1.3.2",
+  "unity": "6000.7",
+  "version": "2.0.0",
   "documentationUrl": "https://github.com/itsJimothy/Unity-Setup/blob/main/Documentation~/index.md",
   "author": {
     "name": "Jimothy",

@@ -6,7 +6,7 @@ namespace Jimothy.Setup
 {
     public static class ProjectSetup
     {
-        [MenuItem("Tools/Setup/Create Folders")]
+        [MenuItem("Tools/Setup/Create Folders", false, int.MinValue)]
         public static void CreateFolders()
         {
             Folders.Create("_Project", "Animations", "Code", "Input", "Ignore", "Imports",
@@ -24,7 +24,35 @@ namespace Jimothy.Setup
             AssetDatabase.Refresh();
         }
 
-        [MenuItem("Tools/Setup/Import Essential Assets")]
+        [MenuItem("Tools/Setup/Import vAssets", false, -995)]
+        public static void ImportVAssets()
+        {
+            // vRuler: https://assetstore.unity.com/packages/tools/utilities/vruler-249760
+            Assets.ImportAsset("vRuler.unitypackage",
+                "kubacho lab/Editor ExtensionsUtilities");
+
+            // vFolders 2: https://assetstore.unity.com/packages/tools/utilities/vfolders-2-255470
+            Assets.ImportAsset("vFolders 2.unitypackage",
+                "kubacho lab/Editor ExtensionsUtilities");
+
+            // vFavorites 2: https://assetstore.unity.com/packages/tools/utilities/vfavorites-2-263643
+            Assets.ImportAsset("vFavorites 2.unitypackage",
+                "kubacho lab/Editor ExtensionsUtilities");
+
+            // vInspector 2: https://assetstore.unity.com/packages/tools/utilities/vinspector-2-252297
+            Assets.ImportAsset("vInspector 2.unitypackage",
+                "kubacho lab/Editor ExtensionsUtilities");
+
+            // vHierarchy 2: https://assetstore.unity.com/packages/tools/utilities/vhierarchy-2-253397
+            Assets.ImportAsset("vHierarchy 2.unitypackage",
+                "kubacho lab/Editor ExtensionsUtilities");
+
+            // vTabs 2: https://assetstore.unity.com/packages/tools/utilities/vtabs-2-429110
+            Assets.ImportAsset("vTabs 2.unitypackage",
+                "kubacho lab/Editor ExtensionsUtilities");
+        }
+
+        [MenuItem("Tools/Setup/Import Essential Assets", false, -996)]
         public static void ImportEssentialAssets()
         {
             // Editor Console Pro: https://assetstore.unity.com/packages/tools/utilities/editor-console-pro-11889
@@ -44,37 +72,9 @@ namespace Jimothy.Setup
             Assets.ImportAsset("Better Mesh - Mesh Preview Full-insight at a glance.unitypackage",
                 "Tiny Giant Studio/Editor ExtensionsUtilities");
 
-            // vRuler: https://assetstore.unity.com/packages/tools/utilities/vruler-249760
-            Assets.ImportAsset("vRuler.unitypackage",
-                "kubacho lab/Editor ExtensionsUtilities");
-
-            // vFolders 2: https://assetstore.unity.com/packages/tools/utilities/vfolders-2-255470
-            Assets.ImportAsset("vFolders 2.unitypackage",
-                "kubacho lab/Editor ExtensionsUtilities");
-
-            // vInspector 2: https://assetstore.unity.com/packages/tools/utilities/vinspector-2-252297
-            Assets.ImportAsset("vInspector 2.unitypackage",
-                "kubacho lab/Editor ExtensionsUtilities");
-
-            // vHierarchy 2: https://assetstore.unity.com/packages/tools/utilities/vhierarchy-2-253397
-            Assets.ImportAsset("vHierarchy 2.unitypackage",
-                "kubacho lab/Editor ExtensionsUtilities");
-
-            // vTabs 2: https://assetstore.unity.com/packages/tools/utilities/vtabs-2-253396
-            Assets.ImportAsset("vTabs 2.unitypackage",
-                "kubacho lab/Editor ExtensionsUtilities");
-
-            // vFavorites 2: https://assetstore.unity.com/packages/tools/utilities/vfavorites-2-263643
-            Assets.ImportAsset("vFavorites 2.unitypackage",
-                "kubacho lab/Editor ExtensionsUtilities");
-
             // Wingman: https://assetstore.unity.com/packages/tools/utilities/wingman-your-inspector-s-best-friend-303181
             Assets.ImportAsset("Wingman - Your Inspectors Best Friend.unitypackage",
                 "Kyle Rhoads/Editor ExtensionsUtilities");
-
-            // Advanced FPS Counter: https://assetstore.unity.com/packages/tools/utilities/advanced-fps-counter-14656#reviews
-            Assets.ImportAsset("Advanced FPS Counter.unitypackage",
-                "Code Stage/Editor ExtensionsUtilities");
 
             // Scene View Bookmark Tool: https://assetstore.unity.com/packages/tools/utilities/scene-view-bookmark-tool-244521
             Assets.ImportAsset("Scene View Bookmark Tool.unitypackage",
@@ -95,36 +95,17 @@ namespace Jimothy.Setup
             // Ultimate Thumbnails: https://assetstore.unity.com/packages/tools/utilities/ultimate-thumbnails-instant-asset-previews-340970
             Assets.ImportAsset("Ultimate Thumbnails Instant Asset Previews.unitypackage",
                 "Voxel Labs/Editor ExtensionsUtilities");
-
-            // Logwin: https://assetstore.unity.com/packages/tools/utilities/logwin-log-debug-values-tracker-149558
-            // Assets.ImportAsset("LogwinLog - Debug Values Tracker.unitypackage",
-            //     "Julien Foucher/Editor ExtensionsUtilities");
         }
 
-        [MenuItem("Tools/Setup/Specific Assets/Import Final IK", false, -900)]
-        public static void ImportFinalIk()
+        [MenuItem("Tools/Setup/Specific Assets/Import Advanced FPS Counter", false)]
+        public static void ImportAdvancedFPSCounter()
         {
-            // Final IK: https://assetstore.unity.com/packages/tools/animation/final-ik-14290
-            Assets.ImportAsset("Final IK.unitypackage", "RootMotion/Editor ExtensionsAnimation");
+            // Advanced FPS Counter: https://assetstore.unity.com/packages/tools/utilities/advanced-fps-counter-14656#reviews
+            Assets.ImportAsset("Advanced FPS Counter.unitypackage",
+                "Code Stage/Editor ExtensionsUtilities");
         }
 
-        [MenuItem("Tools/Setup/Specific Assets/Import UMotion Pro", false, -910)]
-        public static void ImportUMotionPro()
-        {
-            // UMotion Pro: https://assetstore.unity.com/packages/tools/animation/umotion-pro-animation-editor-95991
-            Assets.ImportAsset("UMotion Pro - Animation Editor.unitypackage",
-                "Soxware Interactive/Editor ExtensionsAnimation");
-        }
-
-        [MenuItem("Tools/Setup/Specific Assets/Import Beautify 3", false, -500)]
-        public static void ImportBeautify()
-        {
-            // Beautify 3: https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/beautify-3-advanced-post-processing-233073
-            Assets.ImportAsset("Beautify 3 - Advanced Post Processing.unitypackage",
-                "Kronnect/ShadersFullscreen Camera Effects");
-        }
-
-        [MenuItem("Tools/Setup/Specific Assets/Import Audio Preview Tool", false, -700)]
+        [MenuItem("Tools/Setup/Specific Assets/Import Audio Preview Tool", false)]
         public static void ImportAudioPreviewTool()
         {
             // Audio Preview Tool: https://assetstore.unity.com/packages/tools/audio/audio-preview-tool-244446
@@ -132,15 +113,7 @@ namespace Jimothy.Setup
                 "Warped Imagination/Editor ExtensionsAudio");
         }
 
-        [MenuItem("Tools/Setup/Specific Assets/Import Animancer Pro", false, -980)]
-        public static void ImportAnimancer()
-        {
-            // Animancer Pro
-            Assets.ImportAsset("Animancer Pro.unitypackage",
-                "Kybernetik/ScriptingAnimation");
-        }
-
-        [MenuItem("Tools/Setup/Specific Assets/Grabbit 2", false, -900)]
+        [MenuItem("Tools/Setup/Specific Assets/Grabbit 2", false)]
         public static void ImportGrabbit2()
         {
             // Grabbit 2: https://assetstore.unity.com/packages/tools/level-design/grabbit-2-physics-placement-collider-generation-386736
@@ -148,7 +121,7 @@ namespace Jimothy.Setup
                 "Jungle/Editor ExtensionsDesign");
         }
 
-        [MenuItem("Tools/Setup/Install Essential Packages")]
+        [MenuItem("Tools/Setup/Install Essential Packages", false, -994)]
         public static void InstallEssentialPackages()
         {
             Packages.InstallPackages(new[]
@@ -159,7 +132,7 @@ namespace Jimothy.Setup
             });
         }
 
-        [MenuItem("Tools/Setup/Remove Junk Packages")]
+        [MenuItem("Tools/Setup/Remove Junk Packages", false, -993)]
         public static void RemoveJunkPackages()
         {
             Packages.RemovePackages(new[]
@@ -171,7 +144,7 @@ namespace Jimothy.Setup
             });
         }
 
-        [MenuItem("Tools/Setup/Fetch .gitignore")]
+        [MenuItem("Tools/Setup/Fetch .gitignore", false, -999)]
         public static async void FetchGitignore()
         {
             const string url =
@@ -184,7 +157,7 @@ namespace Jimothy.Setup
             Debug.Log("Fetched .gitignore.");
         }
 
-        [MenuItem("Tools/Setup/Fetch LFS .gitattributes")]
+        [MenuItem("Tools/Setup/Fetch LFS .gitattributes", false, -998)]
         public static async void FetchLFSGitattributes()
         {
             const string url =
@@ -197,7 +170,7 @@ namespace Jimothy.Setup
             Debug.Log("Fetched LFS .gitattributes.");
         }
 
-        [MenuItem("Tools/Setup/Fetch non-LFS .gitattributes")]
+        [MenuItem("Tools/Setup/Fetch non-LFS .gitattributes", false, -997)]
         public static async void FetchGitattributes()
         {
             const string url =
